@@ -153,6 +153,31 @@ li {
   color: var(--ink);
 }
 
+.language-toggle {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.language-toggle a {
+  min-width: 38px;
+  min-height: 38px;
+  padding: 7px 9px;
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+}
+
+.language-toggle a:hover,
+.language-toggle a:focus-visible,
+.language-toggle a[aria-current="page"] {
+  background: var(--surface);
+  color: var(--ink);
+}
+
 .brand {
   width: 44px;
   height: 44px;
@@ -676,8 +701,11 @@ a.social-button {
   }
 
   .nav {
-    height: 68px;
-    padding: 0 16px;
+    min-height: 68px;
+    height: auto;
+    padding: 8px 16px;
+    flex-wrap: wrap;
+    row-gap: 4px;
   }
 
   .brand {
@@ -687,9 +715,23 @@ a.social-button {
 
   .nav ul {
     gap: 0;
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
   }
 
   .nav ul a {
+    min-height: 34px;
+    padding: 6px 7px;
+    font-size: 0.74rem;
+  }
+
+  .language-toggle {
+    margin-left: auto;
+  }
+
+  .language-toggle a {
+    min-width: 34px;
     min-height: 34px;
     padding: 6px 7px;
     font-size: 0.74rem;
@@ -779,6 +821,12 @@ a.social-button {
 
 @media (max-width: 420px) {
   .nav ul a {
+    padding-inline: 4px;
+    font-size: 0.68rem;
+  }
+
+  .language-toggle a {
+    min-width: 32px;
     padding-inline: 5px;
     font-size: 0.68rem;
   }
